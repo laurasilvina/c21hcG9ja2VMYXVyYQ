@@ -12,37 +12,41 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Laura =====
-[1]Laura       |09:23:59 | 01-01-2027| login OK @laurasilvinaa | score=5280 rank=703
-[1]Laura       |09:23:59 | 01-01-2027| serverTime=2027-01-01T09:23:58.000Z local=2027-01-01T09:23:59.089Z
+[1]Laura       |08:50:45 | 02-01-2027| login OK @laurasilvinaa | score=5310 rank=705
+[1]Laura       |08:50:45 | 02-01-2027| serverTime=2027-01-02T08:50:45.000Z local=2027-01-02T08:50:45.639Z
 --> [1]Laura menjalankan: Claim Daily
-[1]Laura       |09:24:00 | 01-01-2027| daily: OK +10 poin score=5290
---> [1]Laura menjalankan: Auto All Tasks (2 pending)
-[1]Laura       |09:24:01 | 01-01-2027| [1/2] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/laurasilvinaa/status/2138928718357346956
-[1]Laura       |09:24:01 | 01-01-2027| delay 10s...
-[1]Laura       |09:24:13 | 01-01-2027| [2/2] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/laurasilvinaa/status/2138928845206053898
-[1]Laura       |09:24:13 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Laura       |09:24:14 | 01-01-2027| [1/1] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138833345228488 | proof=https://x.com/laurasilvinaa/status/2138928816928640273
+[1]Laura       |08:50:47 | 02-01-2027| daily: OK +10 poin score=5320
+--> [1]Laura menjalankan: Auto All Tasks (4 pending)
+[1]Laura       |08:50:49 | 02-01-2027| [1/4] 264ed7db (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/laurasilvinaa/status/2139282756074503590
+[1]Laura       |08:50:49 | 02-01-2027| delay 10s...
+[1]Laura       |08:51:01 | 02-01-2027| [2/4] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/laurasilvinaa/status/2139282945494623418
+[1]Laura       |08:51:01 | 02-01-2027| delay 10s...
+[1]Laura       |08:51:12 | 02-01-2027| [3/4] b239531e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/laurasilvinaa/status/2139282990977454056
+[1]Laura       |08:51:12 | 02-01-2027| delay 10s...
+[1]Laura       |08:51:24 | 02-01-2027| [4/4] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213927875539070 | proof=https://x.com/laurasilvinaa/status/2139282972071355104
+[1]Laura       |08:51:24 | 02-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Laura       |08:51:25 | 02-01-2027| [1/1] 264ed7db (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"264ed7db-fd6c-449f-a673-c1b10de3e77a","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2139278755390701 | proof=https://x.com/laurasilvinaa/status/2139283022431016781
 --> [1]Laura menjalankan: Watch Anime
-[1]Laura       |09:24:14 | 01-01-2027| watch: semua video sudah completed
+[1]Laura       |08:51:26 | 02-01-2027| watch: semua video sudah completed
 --> [1]Laura menjalankan: Read Article
-[1]Laura       |09:24:14 | 01-01-2027| news: 38/38 artikel selesai dibaca
-[1]Laura       |09:24:15 | 01-01-2027| mint eligibility: {"userId":"1922976315243888640","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@laurasilvinaa","status":"submitted","revision":"30be5b8a-e652-4bbb-b078-aa6d0906
-[1]Laura       |09:24:15 | 01-01-2027| news: semua artikel sudah dibaca
+[1]Laura       |08:51:26 | 02-01-2027| news: 38/38 artikel selesai dibaca
+[1]Laura       |08:51:27 | 02-01-2027| mint eligibility: {"userId":"1922976315243888640","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@laurasilvinaa","status":"submitted","revision":"30be5b8a-e652-4bbb-b078-aa6d0906
+[1]Laura       |08:51:27 | 02-01-2027| news: semua artikel sudah dibaca
 --> [1]Laura menjalankan: Quiz Anime
 --> [1]Laura menjalankan: Music Missions (realtime, bisa lama!)
-[1]Laura       |09:24:16 | 01-01-2027| music: kedua misi sudah tercapai, stop
-[1]Laura       |09:24:16 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Laura       |09:24:16 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Laura       |09:24:16 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Laura       |08:51:28 | 02-01-2027| music: kedua misi sudah tercapai, stop
+[1]Laura       |08:51:28 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Laura       |08:51:28 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Laura       |08:51:28 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Laura menjalankan: Claim Missions
-[1]Laura       |09:24:16 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Laura       |09:24:16 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Laura       |09:24:16 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Laura       |08:51:28 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Laura       |08:51:28 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Laura       |08:51:28 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Laura menjalankan: Check Eligibility
 
 --- eligibility [1]Laura ---
-  @laurasilvinaa | score=5280 rank=703
-  tasks    [#############-------] 4/6
+  @laurasilvinaa | score=5310 rank=705
+  tasks    [##########----------] 4/8
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -53,17 +57,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Laura menjalankan: Read Manga
-[1]Laura       |09:24:18 | 01-01-2027| manga: 0/13 chapter belum completed
+[1]Laura       |08:51:31 | 02-01-2027| manga: 0/13 chapter belum completed
 --> [1]Laura menjalankan: Get Gift
-[1]Laura       |09:24:20 | 01-01-2027| gift: 3/12 belum diterima
-[1]Laura       |09:24:20 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Laura       |09:24:22 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Laura       |09:24:25 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Laura       |08:51:33 | 02-01-2027| gift: 3/12 belum diterima
+[1]Laura       |08:51:33 | 02-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Laura       |08:51:36 | 02-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Laura       |08:51:38 | 02-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Laura menjalankan: Setup Profile
-[1]Laura       |09:24:27 | 01-01-2027| profile: bio="https://x.com/laurasilvinaa" fav=oshi rewardAt=1791812510
-[1]Laura       |09:24:27 | 01-01-2027| profile: bonus sudah diklaim, skip
+[1]Laura       |08:51:41 | 02-01-2027| profile: bio="https://x.com/laurasilvinaa" fav=oshi rewardAt=1791812510
+[1]Laura       |08:51:41 | 02-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Laura menjalankan: Bind Wallet
-[1]Laura       |09:24:28 | 01-01-2027| wallet: sudah terikat 3hVHVCUd7d... (solana)
+[1]Laura       |08:51:41 | 02-01-2027| wallet: sudah terikat 3hVHVCUd7d... (solana)
 
 == RINGKASAN ==
-- Laura: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Laura: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
